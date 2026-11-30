@@ -1,0 +1,31 @@
+# macOS / Windows metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# IDE / temporary files
+.vs/
+.idea/
+*.user
+*.log
+*.tmp
+*.bak
+
+# Flash / Adobe AIR build output
+bin/
+obj/
+build/
+
+# Duplicate / backup application copies (not for publication)
+pitufos2mac copia.app/
+pitufos2-app copia.xml
+Copia de */
+Backup_old/
+
+# Sealed build artifacts with unredacted package signatures
+pitufos2.rar
+pitufos2mac.zip
+pitufos2mac.dmg

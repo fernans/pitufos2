@@ -1,0 +1,5 @@
+﻿<saltarin videoL="data/saltarin1L.flv" videoR="data/saltarin1R.flv" />
+<saltarin videoL="data/saltarin2L.flv" videoR="data/saltarin2R.flv" />
+<saltarin videoL="data/saltarin3L.flv" videoR="data/saltarin3R.flv" />
+<anuncio videoL="data/anuncioL.flv" videoR="data/anuncioR.flv" />
+<boton swfL="data/botonL.swf" swfR="data/botonR.swf" pausa="10" />

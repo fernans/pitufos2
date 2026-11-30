@@ -1,0 +1,5 @@
+﻿<saltarin videoL="data/Salta_LEFT_test.flv" videoR="data/salta_RIGHT_test.flv" />
+<saltarin videoL="data/Salta_LEFT_test.flv" videoR="data/salta_RIGHT_test.flv" />
+<anuncio videoL="data/LEFT_test.flv" videoR="data/RIGHT_test.flv" />
+<anuncio videoL="data/RIGHT_test.flv" videoR="data/LEFT_test.flv" />
+<boton swfL="data/t2l.swf" swfR="data/t2r.swf" loopini="25" loopfin="51" />

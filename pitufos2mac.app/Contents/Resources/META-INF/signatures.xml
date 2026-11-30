@@ -1,0 +1,44 @@
+<signatures>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="PackageSignature">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+      <SignatureMethod Algorithm="http://www.w3.org/TR/xmldsig-core#rsa-sha1"/>
+      <Reference URI="#PackageContents">
+        <Transforms>
+          <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <DigestValue>O+h92gydtZTK2rgVFTS7psvW9IL4Zfpq7dcVxWPDMrg=</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue Id="PackageSignatureValue">XXX-XXX-XXX</SignatureValue> <!-- digital signature -->
+    <KeyInfo>
+      <X509Data>
+        <X509Certificate>XXX-XXX-XXX</X509Certificate> <!-- certificate -->
+      </X509Data>
+    </KeyInfo>
+    <Object>
+      <Manifest Id="PackageContents">
+        <Reference URI="mimetype"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>0/oCb84THKMagtI0Dy0KogEu92TegdesqRr/clXct1c=</DigestValue></Reference><Reference URI="META-INF/AIR/application.xml"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>bFUWlEg3GTY5jEuXW0j6sh1AuDXlqmAMQMzVp0frFN4=</DigestValue></Reference><Reference URI="config.xml"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>MzJpJWs1lsY4DhkAfVsykkl1HKIs12Es80QWtN+O5jY=</DigestValue></Reference><Reference URI="data/anuncioL.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>oWP3oiDbW2RBP//CGZFC12/6hdEx7+7APF5p6HE7PqM=</DigestValue></Reference><Reference URI="data/anuncioR.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>oWP3oiDbW2RBP//CGZFC12/6hdEx7+7APF5p6HE7PqM=</DigestValue></Reference><Reference URI="data/botonL.png"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>vXNxbU7X69tbPGVhBBzrjZJdZDSCRQwZyMP1jSbc4VA=</DigestValue></Reference><Reference URI="data/botonR.png"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>lNjg0zpHMik8o0MfkvrKY4yo+Jd211Z4DLfdzguNYLw=</DigestValue></Reference><Reference URI="data/Button_LEFT_test.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>D8PFfw6ir9T/X4KM5X9lfqQ1KFMsXXMkuq83nwZ8Knw=</DigestValue></Reference><Reference URI="data/Button_RIGHT_test.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>UI8vdAZhnIUJ62FN11mx5E9kLwjdKpT7Yx5UNBx4Zm0=</DigestValue></Reference><Reference URI="data/LEFT.png"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>xnOahBoYp/3FmDYEWUlLiwO4eu6k/HxDo+BPyz+6Adc=</DigestValue></Reference><Reference URI="data/LEFT_test.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>YwXVM9sSZOorTOJlTwX3Nv7GybD98+ishz9KIUX2EjQ=</DigestValue></Reference><Reference URI="data/left_title.swf"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>/f96Ii68m4goEJVQV9ARGORdEpRuuhPenP85Ak/CI2k=</DigestValue></Reference><Reference URI="data/RIGHT.png"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>sw3KsVlN2D/TSTScTT0YZefkU4HnIR9yDMBYLoJQ1hU=</DigestValue></Reference><Reference URI="data/RIGHT_test.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>DYD06dnOQ34N2mukT0DIyhTIk2SxhlLYKqaFy6oZMdE=</DigestValue></Reference><Reference URI="data/right_title.swf"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>Jylc+Ahp2RQMw0uGqDeIeQsDHyiArRGXRsAPJpmvLzE=</DigestValue></Reference><Reference URI="data/Salta_LEFT_test.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>DKrul7Ii4XQQL8oiuLHnoaUYPn8NtLGrciAqoBfE5Dk=</DigestValue></Reference><Reference URI="data/salta_RIGHT_test.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>B0UqFksJljz6TPE6a5ft1yliGHyNPp8qZb0OXzrH7KA=</DigestValue></Reference><Reference URI="data/saltarin1L.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>eGLGcmt3yCNkB4Zb8+2kTOGEfIdsdB0heF++F3rzn5c=</DigestValue></Reference><Reference URI="data/saltarin1R.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>eGLGcmt3yCNkB4Zb8+2kTOGEfIdsdB0heF++F3rzn5c=</DigestValue></Reference><Reference URI="data/saltarin2L.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>ZmA9WsPtx0+Rc5zyQgBw9VF6B7GJexRvZvy8KtrDxPI=</DigestValue></Reference><Reference URI="data/saltarin2R.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>ZmA9WsPtx0+Rc5zyQgBw9VF6B7GJexRvZvy8KtrDxPI=</DigestValue></Reference><Reference URI="data/saltarin3L.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>yiHcFVQQZlNswJaGxScQc0X8ZcMr4hlxYRQG8oylA6c=</DigestValue></Reference><Reference URI="data/saltarin3R.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>yiHcFVQQZlNswJaGxScQc0X8ZcMr4hlxYRQG8oylA6c=</DigestValue></Reference><Reference URI="data/saltarinL.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>eGLGcmt3yCNkB4Zb8+2kTOGEfIdsdB0heF++F3rzn5c=</DigestValue></Reference><Reference URI="data/saltarinR.flv"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>ZmA9WsPtx0+Rc5zyQgBw9VF6B7GJexRvZvy8KtrDxPI=</DigestValue></Reference><Reference URI="data/t2l.swf"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>o7/aPHORM5xapEUq4nuAIhYVDhRyAQ1bBl2qK8nyE30=</DigestValue></Reference><Reference URI="data/t2r.swf"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>4lViIYYyptZyYSToPc+ItnOLKLEoJ5cxoWVN4Axgn94=</DigestValue></Reference><Reference URI="data/Thumbs.db"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>7cmv3zaPvA7ip7ik2MizN+tQ5ttYnhzAgmICbo1WlX8=</DigestValue></Reference><Reference URI="pitufos2.swf"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></DigestMethod><DigestValue>FoPvLPfk/RZhniWaM2/bjQJFVHTHpimCGPEKg32s86Y=</DigestValue></Reference>
+      </Manifest>
+    </Object>
+    <Object xmlns:xades="http://uri.etsi.org/01903/v1.1.1#" > 
+  <xades:QualifyingProperties>
+    <xades:UnsignedProperties > 
+      <xades:UnsignedSignatureProperties>
+        <xades:SignatureTimeStamp>
+     	  <xades:HashDataInfo uri="#PackageSignatureValue">
+     	    <Transforms>
+          	  <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+            </Transforms>
+            <xades:EncapsulatedTimeStamp>
+              XXX-XXX-XXX
+            </xades:EncapsulatedTimeStamp> <!-- certificate -->     	
+     	  </xades:HashDataInfo>     	
+        </xades:SignatureTimeStamp>
+      </xades:UnsignedSignatureProperties> 
+    </xades:UnsignedProperties>
+  </xades:QualifyingProperties>
+</Object>
+  </Signature>
+</signatures>
